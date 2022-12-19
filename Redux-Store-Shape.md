@@ -1,44 +1,46 @@
-> 
-***
-
-
-store = { session: {}, spots: { allSpots: { [spotId]: { spotData, }, OrderedList: [], },
-
-singleSpot: {
-  spotData,
-  SpotImages: [imagesData],
-  Owner: {
-    ownerData,
-  },
-},
-
-},
-
-reviews: {
-
-spot: {
-  [reviewId]: {
-    reviewData,
-    User: {
-      userData,
+store = {
+  session: {},
+  spots: {
+    allSpots: {
+      [spotId]: {
+        spotData,
+      },
+   OrderedList: [],
     },
-    ReviewImages: [imagesData],
-  },
-OrderedList: [],
-},
-
-user: {
-  [reviewId]: {
-    reviewData,
-    User: {
-      userData,
-    },
-    Spot: {
+ 
+    singleSpot: {
       spotData,
+      SpotImages: [imagesData],
+      Owner: {
+        ownerData,
+      },
     },
-    ReviewImages: [imagesData],
   },
- OrderedList: [],
-},
-
-},
+  
+  reviews: {
+   
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        ReviewImages: [imagesData],
+      },
+    OrderedList: [],
+    },
+   
+    user: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        Spot: {
+          spotData,
+        },
+        ReviewImages: [imagesData],
+      },
+     OrderedList: [],
+    },
+  },
